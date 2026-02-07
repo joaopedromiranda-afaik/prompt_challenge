@@ -1,0 +1,233 @@
+[
+  {
+    "B3 Code": "CRA021003F5",
+    "Company": "ECO SECURITIZADORA DE DIREITOS CREDITÓRIOS DO AGRONEGÓCIO S.A.",
+    "Serie": 1,
+    "Issue": 121,
+    "Issue Date": "2021-10-18T00:00:00.000Z",
+    "Maturity Date": "2027-10-15T00:00:00.000Z",
+    "Index": "IPCA",
+    "Index Multiplier": null,
+    "Interest New Criteria- Rate": 6.9946,
+    "Yield Start Date": "2021-12-09T00:00:00.000Z",
+    "Lag": null,
+    "ISIN": "BRECOACRA7V9",
+    "Interest New Criteria- Term": null,
+    "Quantity Issued": 240000,
+    "Nominal Value": 1000,
+    "Concentration": null,
+    "Debtor": "JF CITRUS AGROPECUÁRIA S.A.",
+    "Debtor CNPJ": "08104691000185",
+    "instrumentType": "CRA",
+    "Tax Free (Law 12_431)": "S",
+    "Early Redemption (call option)": "S",
+    "Trustee": "PENTAGONO S. A. DISTRIBUIDORA",
+    "Index For Maturities Before The 15th": null,
+    "Annual Update Month": null,
+    "Curve Correction Final Period Indicator": "N",
+    "has_price": true,
+    "is_callable": false,
+    "is_validated": true,
+    "is_multiplicative_amortization": true,
+    "were_redeemed": false,
+    "Inflation_offset_in_months": 0,
+    "DI1_offset_in_days": 0,
+    "Price Index Reference Day": 15,
+    "redeemed_date": "2027-10-15T00:00:00.000Z",
+    "calculation_method": "REGULAR",
+    "use_inflation_projection": true,
+    "Inflation Start Date": "2021-12-09T00:00:00.000Z",
+    "fi_analytics_agenda": {
+      "_id": {
+        "$oid": "6504c1d6a6eadbc31d26ef06"
+      },
+      "agenda": [
+        {
+          "version": 1,
+          "initial_date": {
+            "$date": "2023-01-02T00:00:00Z"
+          },
+          "final_date": null,
+          "value": [
+            [
+              "EVENT_DATE",
+              "ACTUAL_EVENT_DATE",
+              "EVENT",
+              "PERCENTUAL_RATE",
+              "STATUS",
+              "AMOUNT",
+              "INTERNAL_USE",
+              "CALCULUS_REFERENCE_DATE",
+              "PERCENTAGE_TO_PRINCIPAL_INCORPORATION"
+            ],
+            [
+              "18/04/2022",
+              "18/04/2022",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "EARLY UP INFORMATION",
+              "25.16563279",
+              false,
+              "",
+              ""
+            ],
+            [
+              "17/10/2022",
+              "17/10/2022",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "EARLY UP INFORMATION",
+              "36.11433355",
+              false,
+              "",
+              ""
+            ],
+            [
+              "17/04/2023",
+              "17/04/2023",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "EARLY UP INFORMATION",
+              "37.16872441",
+              false,
+              "",
+              ""
+            ],
+            [
+              "16/10/2023",
+              "16/10/2023",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/04/2024",
+              "15/04/2024",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2024",
+              "15/10/2024",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/04/2025",
+              "15/04/2025",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2025",
+              "15/10/2025",
+              "AMORTIZATION",
+              "33.3333",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2025",
+              "15/10/2025",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/04/2026",
+              "15/04/2026",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2026",
+              "15/10/2026",
+              "AMORTIZATION",
+              "50",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2026",
+              "15/10/2026",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/04/2027",
+              "15/04/2027",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2027",
+              "15/10/2027",
+              "INTEREST_PAYMENT",
+              "6.9946",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ],
+            [
+              "15/10/2027",
+              "15/10/2027",
+              "MATURITY_REDEMPTION",
+              "",
+              "INFORM UP",
+              "",
+              false,
+              "",
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  }
+]
